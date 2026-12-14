@@ -24,5 +24,6 @@ public class Calculadora {
         }
 
         System.out.println("Resultado: " + resultado);
+        System.out.println("exemplo de inclusão";)
     }
 }
